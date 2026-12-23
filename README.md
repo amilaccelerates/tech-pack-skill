@@ -90,3 +90,7 @@ references/         sizes, drawing rules, Chinese terms, checklists, data format
 scripts/            build, check, overlay, lettering
 examples/tote-bag/  a complete example. Olive Street is an invented brand
 ```
+
+## Licence
+
+[MIT](LICENSE). Use it, change it, sell what you make with it.
