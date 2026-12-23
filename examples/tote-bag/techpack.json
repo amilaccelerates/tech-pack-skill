@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "file": "olive-street-tote",
+    "brand": "OLIVE STREET",
+    "style": { "en": "Market tote", "zh": "帆布购物袋" },
+    "styleNo": "OS-TOTE-01",
+    "version": "1",
+    "date": "2026-12-23",
+    "type": { "en": "Flat tote bag, inside pocket", "zh": "平口手提袋，带内袋" },
+    "size": { "en": "One size", "zh": "均码" },
+    "unit": "mm",
+    "accent": "#c9d8a5"
+  },
+  "languages": ["en", "zh"],
+  "colourways": [
+    {
+      "name": { "en": "Colour 1: natural", "zh": "配色 1：本白色" },
+      "short": { "en": "Colour 1", "zh": "配色 1" },
+      "note": { "en": "Undyed canvas, green print and stitching to match the cloth.", "zh": "本色帆布，绿色印花，车线与面料同色。" },
+      "colours": { "fabric": "#efe6d2", "inside": "#dccfb4", "line": "#2a2a26", "stitch": "#8d8063", "art": "#23452f" },
+      "swatches": [
+        { "hex": "#efe6d2", "name": { "en": "Canvas, handles, thread", "zh": "帆布、提手、车线" }, "code": { "en": "Undyed", "zh": "本色，不染" } },
+        { "hex": "#23452f", "name": { "en": "Print", "zh": "印花" }, "code": { "en": "Dark green, match the swatch we send", "zh": "深绿色，按我方寄出的色样" } }
+      ]
+    },
+    {
+      "name": { "en": "Colour 2: dark green", "zh": "配色 2：深绿色" },
+      "short": { "en": "Colour 2", "zh": "配色 2" },
+      "note": { "en": "Dyed canvas, cream print. The print must hide the green completely.", "zh": "染色帆布，米白色印花。印花必须完全盖住绿色底布。" },
+      "colours": { "fabric": "#23452f", "inside": "#1a3524", "line": "#0e1c13", "stitch": "#86a08d", "art": "#efe6d2" },
+      "swatches": [
+        { "hex": "#23452f", "name": { "en": "Canvas, handles, thread", "zh": "帆布、提手、车线" }, "code": { "en": "Dark green, match the swatch we send", "zh": "深绿色，按我方寄出的色样" } },
+        { "hex": "#efe6d2", "name": { "en": "Print", "zh": "印花" }, "code": { "en": "Cream, match the natural canvas", "zh": "米白色，与本色帆布一致" } }
+      ]
+    }
+  ],
+  "measurements": [
+    { "code": "A", "name": { "en": "Bag width", "zh": "袋宽" }, "value": 380, "tol": 5, "source": "given" },
+    { "code": "B", "name": { "en": "Bag height, opening to bottom", "zh": "袋高，袋口至袋底" }, "value": 420, "tol": 5, "source": "given" },
+    { "code": "C", "name": { "en": "Handle width", "zh": "提手宽" }, "value": 25, "tol": 2, "source": "estimated" },
+    { "code": "D", "name": { "en": "Handle drop: opening to the inside of the handle", "zh": "提手高：袋口至提手内侧顶点" }, "value": 280, "tol": 10, "source": "estimated" },
+    { "code": "E", "name": { "en": "Space between the two ends of a handle", "zh": "同一提手两端的内侧间距" }, "value": 130, "tol": 5, "source": "estimated" },
+    { "code": "F", "name": { "en": "Top hem height", "zh": "袋口折边高" }, "value": 30, "tol": 2, "source": "estimated" },
+    { "code": "G", "name": { "en": "Pocket width", "zh": "内袋宽" }, "value": 180, "tol": 5, "source": "estimated" },
+    { "code": "H", "name": { "en": "Pocket height", "zh": "内袋高" }, "value": 200, "tol": 5, "source": "estimated" },
+    { "code": "J", "name": { "en": "Opening to the top of the pocket", "zh": "袋口至内袋上沿" }, "value": 70, "tol": 5, "source": "estimated" },
+    { "code": "K", "name": { "en": "Opening to the top of the print", "zh": "袋口至印花上沿" }, "value": 130, "tol": 5, "source": "estimated" }
+  ],
+  "pages": [
+    {
+      "type": "overview",
+      "drawings": [{ "src": "flats/front.svg" }, { "src": "flats/back.svg" }, { "src": "flats/inside.svg" }],
+      "facts": [
+        [{ "en": "Shape", "zh": "袋型" }, { "en": "Flat bag, no gusset", "zh": "平袋，无侧边、无底边" }],
+        [{ "en": "Fabric", "zh": "面料" }, { "en": "100% cotton canvas, 400 g/m²", "zh": "100% 棉帆布，400 g/m²" }],
+        [{ "en": "Size", "zh": "尺寸" }, { "en": "{A} × {B} mm, without the handles", "zh": "{A} × {B} mm，不含提手" }],
+        [{ "en": "Handles", "zh": "提手" }, { "en": "2 long handles, drop {D} mm", "zh": "2 条长提手，提手高 {D} mm" }],
+        [{ "en": "Inside", "zh": "里面" }, { "en": "One open pocket", "zh": "一个开口内袋" }],
+        [{ "en": "Front", "zh": "正面" }, { "en": "Screen print, one colour", "zh": "单色丝网印花" }],
+        [{ "en": "Back", "zh": "背面" }, { "en": "No print", "zh": "无印花" }]
+      ],
+      "rules": [
+        { "en": "<b>Numbers come first.</b> If a drawing and a number differ, follow the number.", "zh": "<b>以数字为准。</b>图与数字不一致时，按数字做。" },
+        { "en": "<b>The canvas must stay soft.</b> No plastic coating.", "zh": "<b>帆布必须柔软。</b>不加塑胶涂层。" },
+        { "en": "<b>Ask before you change anything.</b>", "zh": "<b>如需改动，请先询问我们。</b>" }
+      ]
+    },
+    {
+      "type": "parts",
+      "parts": [
+        { "n": 1, "name": { "en": "Front and back", "zh": "前片和后片" }, "material": { "en": "Cotton canvas, 400 g/m², pre-shrunk", "zh": "棉帆布，400 g/m²，预缩" } },
+        { "n": 2, "name": { "en": "Handles", "zh": "提手" }, "material": { "en": "Same canvas, folded, stitched along both edges", "zh": "同款帆布对折，两边车线" } },
+        { "n": 3, "name": { "en": "Top hem", "zh": "袋口折边" }, "material": { "en": "Folded twice, {F} mm high, one row of stitching", "zh": "两折，高 {F} mm，车一道线" } },
+        { "n": 4, "name": { "en": "Handle ends", "zh": "提手固定位" }, "material": { "en": "Sewn on the inside of the hem, box and cross stitch", "zh": "车在折边内侧，方框加交叉线加固" } },
+        { "n": 5, "name": { "en": "Print", "zh": "印花" }, "material": { "en": "Screen print, water-based ink", "zh": "丝网印花，水性油墨" }, "colour": "art" },
+        { "n": 6, "name": { "en": "Pocket", "zh": "内袋" }, "material": { "en": "Same canvas, sewn on three sides to the back panel", "zh": "同款帆布，三边车在后片里面" } },
+        { "n": 7, "name": { "en": "Side and bottom seams", "zh": "侧缝和底缝" }, "material": { "en": "French seam, no raw edge inside", "zh": "来去缝，里面不露毛边" } },
+        { "n": 8, "name": { "en": "Care label", "zh": "洗水唛" }, "material": { "en": "White, in the side seam: fibre, care, origin", "zh": "白色，车在侧缝里：成分、洗涤、产地" }, "colour": "#ffffff" }
+      ],
+      "drawings": [
+        [
+          { "src": "flats/front.svg", "label": { "en": "Outside", "zh": "外面" }, "callouts": [{ "n": 1, "at": [40, 350], "label": [-55, 350] }, { "n": 2, "at": [112, -150], "label": [-55, -150] }, { "n": 3, "at": [40, 15], "label": [-55, 15] }, { "n": 5, "at": [82, 222], "label": [-55, 222] }] },
+          { "src": "flats/inside.svg", "label": { "en": "Inside, front panel removed", "zh": "里面（前片未画）" }, "callouts": [{ "n": 4, "at": [268, 15], "label": [320, -55] }, { "n": 6, "at": [250, 200], "label": [435, 130] }, { "n": 8, "at": [370, 214], "label": [435, 214] }, { "n": 7, "at": [372, 330], "label": [435, 330] }] }
+        ]
+      ]
+    },
+    {
+      "type": "measurements",
+      "drawings": [
+        [
+          { "src": "flats/front.svg", "pad": [3, 18, 9, 18], "label": { "en": "Front", "zh": "正面" }, "dims": [{ "code": "A", "from": [0, 420], "to": [380, 420], "axis": "h", "offset": 5 }, { "code": "B", "from": [380, 0], "to": [380, 420], "axis": "v", "offset": 8 }, { "code": "D", "from": [190, -280], "to": [190, 0], "axis": "v", "offset": 0 }, { "code": "K", "from": [77, 0], "to": [77, 130], "axis": "v", "offset": 0 }] },
+          { "src": "flats/inside.svg", "pad": [14, 18, 4, 18], "label": { "en": "Inside", "zh": "里面" }, "dims": [{ "code": "E", "from": [125, 0], "to": [255, 0], "axis": "h", "offset": -4 }, { "code": "C", "from": [255, 0], "to": [280, 0], "axis": "h", "offset": -4, "labelAt": [335, -28] }, { "code": "F", "from": [0, 0], "to": [0, 30], "axis": "v", "offset": -5 }, { "code": "G", "from": [100, 270], "to": [280, 270], "axis": "h", "offset": 5 }, { "code": "H", "from": [190, 70], "to": [190, 270], "axis": "v", "offset": 0 }, { "code": "J", "from": [190, 0], "to": [190, 70], "axis": "v", "offset": 0 }] }
+        ]
+      ],
+      "notes": [{ "en": "Measure the finished bag flat, after pressing.", "zh": "成品熨平后，平放测量。" }]
+    },
+    {
+      "type": "details",
+      "items": [
+        { "title": { "en": "Handle ends", "zh": "提手固定位" }, "drawing": { "src": "flats/inside.svg", "view": [70, -1, 90, 62] }, "text": { "en": "The handle goes under the hem fold, inside the bag. Stitch a box with a cross on each of the 4 ends.", "zh": "提手塞在袋口折边内侧。4 个固定位都要车方框加交叉线。" } },
+        { "title": { "en": "French seam", "zh": "来去缝" }, "drawing": { "src": "flats/seam.svg" }, "text": { "en": "Cross-section, not to scale. The green line is the second row of stitching.", "zh": "剖面示意图，不按比例。绿色线为第二道车线。" } },
+        { "title": { "en": "Inside pocket", "zh": "内袋" }, "drawing": { "src": "flats/inside.svg", "view": [80, 50, 220, 235] }, "text": { "en": "Hem the top of the pocket first. Then sew the other three sides to the back panel, centred.", "zh": "先把内袋上沿折边车好，再把另外三边车在后片里面，左右居中。" } },
+        { "title": { "en": "Order of work", "zh": "工序" }, "drawing": { "src": "flats/back.svg" }, "steps": [{ "en": "Print the front panel, flat.", "zh": "前片平放印花。" }, { "en": "Sew the pocket on the back panel.", "zh": "把内袋车在后片上。" }, { "en": "Close the sides and the bottom.", "zh": "缝合侧缝和底缝。" }, { "en": "Fold the hem, add the handles.", "zh": "折袋口边，装提手。" }] }
+      ],
+      "textHeight": 31
+    },
+    {
+      "type": "placement",
+      "notes": [
+        { "n": 1, "title": { "en": "Front print", "zh": "正面印花" }, "text": { "en": "Centred left to right. The top of the letters is <b>{K} mm</b> below the opening.", "zh": "左右居中。字母上沿距袋口 <b>{K} mm</b>。" } },
+        { "title": { "en": "Back", "zh": "背面" }, "text": { "en": "No print.", "zh": "无印花。" } },
+        { "title": { "en": "Tolerance", "zh": "公差" }, "text": { "en": "± 5 mm on the position, ± 2 mm on the size of the print.", "zh": "位置 ± 5 mm，印花大小 ± 2 mm。" } }
+      ],
+      "drawings": [[{ "src": "flats/front.svg", "label": { "en": "Front", "zh": "正面" }, "dims": [{ "code": "K", "from": [190, 0], "to": [190, 130], "axis": "v", "offset": 0 }], "callouts": [{ "n": 1, "at": [285, 220], "label": [420, 220] }] }, { "src": "flats/back.svg", "label": { "en": "Back", "zh": "背面" }, "pad": 13 }]]
+    },
+    {
+      "type": "artwork",
+      "items": [{ "file": "artwork/front-print.svg", "title": { "en": "Front print", "zh": "正面印花" }, "technique": { "en": "Screen print, one colour, water-based ink, matt", "zh": "单色丝网印花，水性油墨，哑光" }, "width": 226, "height": 114 }],
+      "rules": [{ "en": "Do not change the letters and do not replace the font.", "zh": "不能改动字形，不能换字体。" }, { "en": "The ink must not crack when the bag is folded.", "zh": "袋子折叠后，印花不能开裂。" }]
+    },
+    {
+      "type": "colourways",
+      "drawings": [{ "src": "flats/front.svg", "label": { "en": "Front", "zh": "正面" } }, { "src": "flats/back.svg", "label": { "en": "Back", "zh": "背面" } }, { "src": "flats/inside.svg", "label": { "en": "Inside", "zh": "里面" } }],
+      "footer": { "en": "Colours on a screen are only a guide. Match the physical swatches we send.", "zh": "屏幕颜色仅供参考，请以我方寄出的实物色样为准。" }
+    },
+    {
+      "type": "samples",
+      "blocks": [
+        { "title": { "en": "Before production, send us", "zh": "大货生产前，请先提供" }, "ordered": true, "items": [{ "en": "A canvas swatch in each colour.", "zh": "每个配色的帆布色样。" }, { "en": "One test print on each colour of canvas.", "zh": "每种颜色帆布上的印花样。" }, { "en": "One finished bag in each colour, with its measurements.", "zh": "每个配色一个成品样，并附实测尺寸。" }, { "en": "<b>Production starts only after we approve the samples in writing.</b>", "zh": "<b>我方书面确认样品后，才能开始大货生产。</b>" }] },
+        { "title": { "en": "We reject a bag if", "zh": "有以下情况的袋子，我们不收" }, "items": [{ "en": "a size is outside the tolerance;", "zh": "尺寸超出公差；" }, { "en": "the print is tilted, cracked or see-through;", "zh": "印花歪斜、开裂或透底；" }, { "en": "a handle end is not reinforced;", "zh": "提手固定位没有加固；" }, { "en": "there are loose threads, stains or holes.", "zh": "有线头、污渍或破洞。" }] },
+        { "title": { "en": "Packing", "zh": "包装" }, "items": [{ "en": "Folded once, no plastic bag, 50 pieces per carton.", "zh": "对折一次，不用塑料袋，每箱 50 个。" }] }
+      ],
+      "quote": [{ "en": "Minimum order", "zh": "起订量" }, { "en": "Unit price, 200 pieces", "zh": "单价，200 个" }, { "en": "Unit price, 500 pieces", "zh": "单价，500 个" }, { "en": "Unit price, 1000 pieces", "zh": "单价，1000 个" }, { "en": "Sample price", "zh": "样品费" }, { "en": "Print set-up cost", "zh": "印花制版费" }, { "en": "Sample lead time", "zh": "打样时间" }, { "en": "Production lead time", "zh": "大货交期" }, { "en": "Shipping cost and terms", "zh": "运费和贸易条款" }],
+      "files": [[{ "en": "Print", "zh": "印花" }, "front-print"], [{ "en": "Drawings", "zh": "线稿" }, "front, back, inside, seam"]]
+    }
+  ]
+}
